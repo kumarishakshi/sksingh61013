@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Shakshi Singh 👋
 
-<!--
-**sksingh61013/sksingh61013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech IT Student at MCKV Institute of Engineering
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- 🌱 Learning MERN Stack
+- 💻 C++, HTML, CSS, JavaScript
+- 📚 Practicing DSA
+- 🚀 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- C++
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## 📫 Connect with Me
+- LinkedIn:www.linkedin.com/in/shakshi-singh-0101ab324
+- Email: sksingh61013@gmail.com
