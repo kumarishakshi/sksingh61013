@@ -17,5 +17,5 @@
 - GitHub
 
 ## 📫 Connect with Me
-- LinkedIn:www.linkedin.com/in/shakshi-singh-0101ab324
+- LinkedIn:www.linkedin.com/in/kumari-shakshi-singh-0101ab324
 - Email: sksingh61013@gmail.com
